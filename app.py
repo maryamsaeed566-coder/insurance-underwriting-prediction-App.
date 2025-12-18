@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt  # <-- Add this line
 
 st.title("Insurance Data Analysis & Linear Regression App")
 df = pd.read_csv(
-    r"C:\Users\Administrator\Desktop\Insurance\insurance kaggle.csv"
+    r"insurance kaggle.csv"
 )
 
 st.subheader("Dataset Preview")
@@ -69,3 +69,4 @@ if st.button("Predict"):
     log_pred = model.predict(input_df)[0]
     charges = np.expm1(log_pred)
     st.success(f"Estimated Charges: ${charges:,.2f}")
+
